@@ -39,3 +39,10 @@ Thumbs.db
 # Secrets
 application-local.properties
 application-secret.properties
+application.properties
+*.key
+*.pem
+*.p12
+*.jks
+*.env
+.env.*
